@@ -8,6 +8,9 @@ Dengan alat ini kamu dapat memilih model sesuai kebutuhan, memakai akun dan sald
 
 ## Disclaimer
 
+> [!WARNING]
+> Gunakan alat ini atas risiko sendiri. Pahami cara kerjanya dan ketentuan layanan yang berlaku sebelum memakainya.
+
 > [!IMPORTANT]
 > - Alat ini tidak berafiliasi dengan, didukung, atau didistribusikan oleh Google maupun penyedia layanan lain. Semua merek dagang milik pemiliknya masing-masing.
 > - Perangkat lunak disediakan **"sebagaimana adanya" (as-is), tanpa jaminan** dalam bentuk apa pun, tersurat maupun tersirat. Penggunaan alat ini sepenuhnya atas risiko pengguna.
