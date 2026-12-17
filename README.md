@@ -6,6 +6,19 @@ Dengan alat ini kamu dapat memilih model sesuai kebutuhan, memakai akun dan sald
 
 > Repo ini adalah **distribusi rilis, bukan open source**. Tidak ada source code di sini, hanya binary, dokumentasi, dan panduan. Lisensi MIT pada repo hanya meliputi file dokumentasi; binary tetap milik pembuat.
 
+## Peringatan: risiko akun & tanpa jaminan
+
+> [!WARNING]
+> **Gunakan atas risiko sendiri.**
+>
+> - Cara kerja alat ini adalah mengarahkan trafik model Antigravity ke penyedia lain. Ini berada di luar penggunaan yang dimaksudkan oleh Google untuk layanannya dan **berpotensi melanggar Terms of Service Antigravity/Google**.
+> - Laporan dari lapangan: sebagian akun Google pengguna **kena suspend** dengan alasan pelanggaran ToS, kemungkinan dari sweep anti-abuse otomatis. Akun Google kamu adalah taruhannya.
+> - **Gunakan akun Google cadangan** (bukan akun utama) saat memakai alat ini. Kerugian saat suspend jadi nol: buat akun baru, login lagi, selesai.
+> - Alat ini **tidak dimodifikasi, tidak memodifikasi**, dan tidak menyimpan kredensial Google. Risikonya murni pada sisi ToS penyedia, bukan keamanan kredensialmu.
+
+> [!IMPORTANT]
+> **TANPA JAMINAN.** Perangkat lunak ini disediakan "sebagaimana adanya", tanpa jaminan dalam bentuk apa pun, tersurat maupun tersirat, termasuk tanpa batasan jaminan kelayakan dagang, kesesuaian untuk tujuan tertentu, dan non-pelanggaran. Pembuat tidak bertanggung jawab atas klaim, kerusakan, atau kewajiban apa pun, termasuk suspend/pemblokiran akun Google, kehilangan akses, atau kerugian data, yang timbul dari penggunaan alat ini. Dengan menginstall dan menjalankan alat ini, kamu menyetujui ketentuan ini.
+
 ## Download
 
 Ambil `Ciora AG Bridge.exe` dari [halaman Releases](../../releases), simpan di mana saja, jalankan langsung. Tanpa install, tanpa dependensi.
